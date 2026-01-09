@@ -1,0 +1,26 @@
+/* body{
+    background-color: blue;
+} */
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.font-open-sans{
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+
+}
+header{
+    background-color: #ffffff;
+    background:url("../Assignment-01/assets/hero-bg.png"),#ffffff;
+}
+.navbar{
+    padding: 16px 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    align-items: center;
+    font-size: Open saga;
+}
